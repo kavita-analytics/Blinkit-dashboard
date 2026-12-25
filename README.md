@@ -46,10 +46,10 @@ To provide stakeholders with a dynamic, multi-page dashboard featuring custom pa
 ## 📸 Dashboard Preview
 
 ### Page 1: Executive Overview
-![Blinkit Overview Dashboard]([images/dashboard_page1.png](https://github.com/kavita-analytics/Blinkit-dashboard/blob/main/Report%201.png))
+![Blinkit Overview Dashboard](https://github.com/kavita-analytics/Blinkit-dashboard/blob/main/Report%201.png)
 
 ### Page 2: Store Data Analysis
-![Store Data Analysis Dashboard]([images/dashboard_page2.png](https://github.com/kavita-analytics/Blinkit-dashboard/blob/main/Report%202.png))
+![Store Data Analysis Dashboard](https://github.com/kavita-analytics/Blinkit-dashboard/blob/main/Report%202.png)
 
 ---
 
